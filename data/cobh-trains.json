@@ -2,22 +2,8 @@
   "ok": true,
   "station": "Cobh",
   "source": "Irish Rail real-time API",
-  "updated_at": "2026-12-06T23:14:56.681758+00:00",
+  "updated_at": "2026-12-07T04:19:59.685206+00:00",
   "message": "Latest available station data.",
   "departures": [],
-  "arrivals": [
-    {
-      "train_code": "D526",
-      "origin": "Cork",
-      "destination": "Cobh",
-      "due_in": 12,
-      "late": 0,
-      "expected_arrival": "23:26",
-      "expected_departure": "00:00",
-      "scheduled_arrival": "23:26",
-      "scheduled_departure": "00:00",
-      "direction": "To Cobh",
-      "location_type": "D"
-    }
-  ]
+  "arrivals": []
 }
